@@ -4,6 +4,9 @@
 import os
 import stat
 
+# Comic structure: a calm, itemised grievance (ornaments, crooked star,
+# dry water bowl) builds sympathy, then a late twist lands the punchline —
+# on Christmas morning everyone admires the presents, not the tree.
 LINE = (
     "I've held your ornaments, lights, and a star crooked since "
     "December 1st, my water bowl bone-dry — and at 6 a.m. you gather "
